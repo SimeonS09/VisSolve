@@ -56,7 +56,7 @@ public class SubstractionAnimation : MonoBehaviour
             else 
             {
                 line2 = currentVisLine2;
-                if (line2.transform.localPosition != new Vector3(20, 20, -1) || line1.angle != 0)
+                if (line2.transform.localPosition != new Vector3(20, 20, -1) || line2.angle != 0)
                 {
                     seq.Append(line2.ChangePosition(new Vector3(20, 20, -1)));
                     seq.Join(gridzooming.UppdateGrid(4 + term2f, 4, 4 + term1f, 4));

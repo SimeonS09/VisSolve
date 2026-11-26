@@ -235,7 +235,8 @@ public class AnzeigeAnimation : MonoBehaviour
             Token doubleRight = null;
             if (i < tokenList.Count - 2) doubleRight = tokenList[i+2];
 
-            if (left.obj.ToString() == "(" && right.obj.ToString() == ")" && ((doubleRight != null && doubleRight.obj.ToString() != "") || (middle.obj is decimal d && d >= 0)))
+            if (left.obj.ToString() == "(" && right.obj.ToString() == ")" && 
+            ((doubleRight != null && doubleRight.obj.ToString() != "") || (middle.obj is decimal d && d >= 0) || doubleRight == null))
             {
                 autoBrackSeq = DOTween.Sequence();
                 autoBrackSeq.Append(RemoveToken(right.ip));

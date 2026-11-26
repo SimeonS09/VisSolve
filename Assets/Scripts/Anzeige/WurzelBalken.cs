@@ -18,6 +18,7 @@ public class WurzelBalken : MonoBehaviour
 
     void Update()
     {
+
         if (lastText != ausgabe.text && ausgabe.text != "")
         {
             lastText = ausgabe.text;
@@ -51,8 +52,8 @@ public class WurzelBalken : MonoBehaviour
             }
             endingPoint = ausgabe.textInfo.characterInfo[ausgabe.textInfo.characterCount-1].topRight;
         }
-        UpdateRoot(startingPoint, endingPoint);
         CheckForRemoval();
+        UpdateRoot(startingPoint, endingPoint);
     }
 
     public void CheckForRemoval()
@@ -82,10 +83,10 @@ public class WurzelBalken : MonoBehaviour
 
         rootBarStart.transform.position = ausgabe.transform.TransformPoint(rootPos);
         rootBarStart.transform.localScale = new Vector3(ausgabe.transform.TransformPoint(endingPoint).x -1 
-        - ausgabe.transform.TransformPoint(startingPoint).x + 1.5f*scale, 0.75f, 0);
+        - ausgabe.transform.TransformPoint(startingPoint).x + 1.5f*scale, 0.75f*scale, 0);
 
         rootBeginningStart.transform.position = ausgabe.transform.TransformPoint(beginningPos);
-        rootBeginningStart.transform.localScale = new Vector3(3*scale, 0.75f, 0);
+        rootBeginningStart.transform.localScale = new Vector3(3*scale, 0.75f*scale, 0);
 
 
         rootBar.GetComponent<SpriteRenderer>().color = newColor;

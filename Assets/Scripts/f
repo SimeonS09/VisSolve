@@ -1,0 +1,35 @@
+M	Animation/AnimationControl.cs
+M	Animation/AnzeigeAnimation.cs
+M	Animation/Calculation-Animationen/AdditionAnimation.cs
+M	Animation/Calculation-Animationen/DivisionAnimation.cs
+M	Animation/Calculation-Animationen/MultiplicationAnimation.cs
+A	Animation/Calculation-Animationen/PowerAnimation.cs
+A	Animation/Calculation-Animationen/PowerAnimation.cs.meta
+A	Animation/Calculation-Animationen/RootAnimation.cs
+A	Animation/Calculation-Animationen/RootAnimation.cs.meta
+M	Animation/Calculation-Animationen/SubstractionAnimation.cs
+M	Animation/General/ArtificialLine/ArtificialLineTransformationWithNumber.cs
+M	Animation/General/ArtificialLine/ArtificialLineTransformations.cs
+M	Animation/General/Line/LineTransformations.cs
+M	Animation/General/Line/NumberPosition.cs
+A	Animation/General/Triangle.meta
+A	Animation/General/Triangle/TriangleTransformations.cs
+A	Animation/General/Triangle/TriangleTransformations.cs.meta
+A	Anzeige.meta
+R058	Logik/AnzeigeEingabe.cs	Anzeige/AnzeigeEingabe.cs
+R100	Logik/AnzeigeEingabe.cs.meta	Anzeige/AnzeigeEingabe.cs.meta
+A	Anzeige/WurzelBalken.cs
+A	Anzeige/WurzelBalken.cs.meta
+M	Buttons/AutoDeselect.cs
+A	Buttons/Exit.cs
+A	Buttons/Exit.cs.meta
+M	Buttons/Pause.cs
+M	Buttons/Settings.cs
+M	Buttons/Speed.cs
+M	Buttons/Stopp.cs
+A	Buttons/test
+A	Buttons/test.meta
+M	Grid/Gridzooming.cs
+M	Informations/InformationControll.cs
+M	Logik/LogikEingabe.cs
+A	Logik/code.meta
